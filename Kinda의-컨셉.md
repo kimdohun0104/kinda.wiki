@@ -1,4 +1,10 @@
 # 컨셉
+
+### Kinda에 대한 글
+Kinda에 대해 쉽게 이해하기 위해선 저의 개인 블로그를 참고하는 것이 좋습니다.  
+[MVI 패턴에 대한 고찰, 이유와 방법 그리고 한계](https://medium.com/@dikolight203/mvi-%ED%8C%A8%ED%84%B4%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EC%B0%B0-%EC%9D%B4%EC%9C%A0%EC%99%80-%EB%B0%A9%EB%B2%95-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%ED%95%9C%EA%B3%84-767cc9973c98)  
+Kinda 버전 0.0.1 당시 작성한 글이기 때문에 코드에 약간 차이가 있지만, 개념은 다르지 않습니다.
+
 ### PureCycle
 Kinda에서 사용하는 상태는 **불변성**을 가지도록 권장합니다. 그 이유는 **PureCycle**을 보장하기 위해서입니다.
 ![](https://miro.medium.com/max/1400/1*v8KIUJ1lssii9HhWXBdLFg.png)  
